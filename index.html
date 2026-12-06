@@ -1,1 +1,160 @@
 
+<header class="header">
+  <a href="#inicio" class="logo">BELLA<span>BEAUTY.</span></a>
+
+  <nav class="menu">
+    <a href="#inicio">Início</a>
+    <a href="#categorias">Categorias</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+
+  <button class="cart-icon" onclick="abrirCarrinho()">
+    Sacola (<span id="contador">0</span>)
+  </button>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="eyebrow">BELEZA COM PERSONALIDADE</span>
+      <h1>Sua beleza.<br>Suas escolhas.</h1>
+      <p>
+        Descubra produtos que combinam com seu estilo
+        e valorizam sua beleza.
+      </p>
+      <a href="#produtos" class="btn-dark">EXPLORAR COLEÇÃO</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1000"
+           alt="Produtos de maquiagem e beleza">
+    </div>
+  </section>
+
+  <section class="categories" id="categorias">
+    <div class="section-heading">
+      <span class="eyebrow">EXPLORE</span>
+      <h2>Encontre seu favorito</h2>
+    </div>
+
+    <div class="category-grid">
+      <a href="#produtos" class="category-card">
+        <span>01</span>
+        <h3>Lábios</h3>
+      </a>
+      <a href="#produtos" class="category-card">
+        <span>02</span>
+        <h3>Pele</h3>
+      </a>
+      <a href="#produtos" class="category-card">
+        <span>03</span>
+        <h3>Rosto</h3>
+      </a>
+    </div>
+  </section>
+
+  <section class="products-section" id="produtos">
+    <div class="section-heading">
+      <span class="eyebrow">SELEÇÃO BELLA BEAUTY</span>
+      <h2>Produtos em destaque</h2>
+      <p>Pequenos detalhes fazem toda a diferença.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="https://i.postimg.cc/M6s2wHtp/IMG-8070.jpg"
+               alt="Kit de batons matte">
+          <span class="tag">DESTAQUE</span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">LÁBIOS</span>
+          <h3>Kit de Batons Matte</h3>
+          <p class="price">R$ 49,99</p>
+          <button class="btn-product" onclick="adicionarAoCarrinho(1)">
+            ADICIONAR À SACOLA
+          </button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="https://i.postimg.cc/FH1GjF36/IMG-8071.jpg"
+               alt="Base líquida HD Una">
+          <span class="tag">DESTAQUE</span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">PELE</span>
+          <h3>Base Líquida HD Una</h3>
+          <p class="price">R$ 49,99</p>
+          <button class="btn-product" onclick="adicionarAoCarrinho(2)">
+            ADICIONAR À SACOLA
+          </button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="https://i.postimg.cc/Wby0cGqm/IMG-8072.jpg"
+               alt="Blush Rare Beauty">
+          <span class="tag">DESTAQUE</span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">ROSTO</span>
+          <h3>Blush Rare Beauty</h3>
+          <p class="price">R$ 49,99</p>
+          <button class="btn-product" onclick="adicionarAoCarrinho(3)">
+            ADICIONAR À SACOLA
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="promo">
+    <span class="eyebrow">BELLA BEAUTY</span>
+    <h2>Beleza é se sentir bem na própria pele.</h2>
+    <a href="#produtos" class="btn-light">DESCUBRA OS PRODUTOS</a>
+  </section>
+
+  <section class="about" id="sobre">
+    <span class="eyebrow">NOSSA ESSÊNCIA</span>
+    <h2>Menos excessos.<br>Mais personalidade.</h2>
+    <p>
+      A Bella Beauty acredita que a maquiagem é uma forma
+      de expressão. Escolha seus favoritos e crie sua própria beleza.
+    </p>
+  </section>
+</main>
+
+<div class="cart-overlay" id="cart">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h2>Sua sacola</h2>
+      <button onclick="fecharCarrinho()" class="close-cart">✕</button>
+    </div>
+
+    <div id="lista-carrinho"></div>
+
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="total-carrinho">R$ 0,00</strong>
+      </div>
+      <button class="btn-dark full" onclick="finalizarPedido()">
+        FINALIZAR PELO WHATSAPP
+      </button>
+      <button class="continue" onclick="fecharCarrinho()">
+        Continuar comprando
+      </button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <a href="#inicio" class="logo">BELLA<span>BEAUTY.</span></a>
+  <p>Beleza com personalidade.</p>
+  <p class="copyright">© 2026 Bella Beauty. Todos os direitos reservados.</p>
+</footer>
